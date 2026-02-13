@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Trisistem.html" },
+    { "source": "/index.html", "destination": "/Trisistem.html" }
+  ]
+}

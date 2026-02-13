@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trisistem - Tienda de Tecnología | Laptops, Smartphones y Accesorios</title>
+    <meta name="description" content="Tienda de tecnología Trisistem - Laptops, smartphones, periféricos y accesorios seleccionados cuidadosamente. Envíos a todo el país. Garantía oficial.">
+    <meta name="keywords" content="tecnología, laptops, smartphones, accesorios, Uruguay, tienda tecnología, computadoras, periféricos">
+    <meta name="author" content="Trisistem">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://trisistem.com/">
+    <meta property="og:title" content="Trisistem - Tienda de Tecnología">
+    <meta property="og:description" content="Todo lo que necesitas en tecnología, en un solo lugar. Laptops, smartphones y accesorios.">
+    <meta property="og:image" content="./Generated_image.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://trisistem.com/">
+    <meta property="twitter:title" content="Trisistem - Tienda de Tecnología">
+    <meta property="twitter:description" content="Todo lo que necesitas en tecnología, en un solo lugar.">
+    <meta property="twitter:image" content="./Generated_image.png">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Trisistem",
+        "description": "Tienda de tecnología especializada en laptops, smartphones y accesorios",
+        "url": "https://trisistem.com",
+        "logo": "./Generated_image.png",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Francisco Fondar",
+            "addressLocality": "Trinidad",
+            "addressRegion": "Flores",
+            "addressCountry": "UY"
+        },
+        "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-13:00"
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        :root {
+            --tech-dark: #0a0e27;
+            --tech-darker: #050816;
+            --tech-blue: #0066ff;
+            --tech-cyan: #00d9ff;
+            --tech-neon: #00f5ff;
+            --tech-purple: #8b5cf6;
+            --tech-blue-hover: #0052cc;
+            --tech-cyan-hover: #00b8d9;
+            --accent-green: #00ff88;
+            --accent-green-hover: #00cc6f;
+            --bg-light: #f0f4f8;
+            --bg-white: #ffffff;
+            --text-dark: #0f172a;
+            --text-medium: #334155;
+            --text-light: #64748b;
+            --border-color: #cbd5e1;
+            --glow-blue: rgba(0, 217, 255, 0.4);
+            --glow-cyan: rgba(0, 245, 255, 0.3);
+        }
+        body {
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+        }
+        header {
+            background: linear-gradient(135deg, var(--tech-dark) 0%, var(--tech-darker) 100%) !important;
+            border-bottom: 1px solid rgba(0, 217, 255, 0.2) !important;
+            box-shadow: 0 4px 20px rgba(0, 217, 255, 0.1), 0 0 40px rgba(0, 102, 255, 0.05);
+        }
+        header a,
+        header p,
+        header button {
+            color: var(--bg-white) !important;
+        }
+        header a:hover {
+            color: var(--tech-cyan) !important;
+            text-shadow: 0 0 10px var(--glow-cyan);
+        }
+        footer {
+            background: linear-gradient(180deg, var(--tech-dark) 0%, var(--tech-darker) 100%);
+            color: var(--bg-white);
+            border-top: 1px solid rgba(0, 217, 255, 0.2);
+            box-shadow: 0 -4px 20px rgba(0, 217, 255, 0.1);
+        }
+        .navbar.admin-navbar {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #1e293b 100%) !important;
+        }
+        .bg-blue-600,
+        .bg-blue-700,
+        .bg-slate-900 {
+            background-color: var(--tech-blue) !important;
+        }
+        .hover\:bg-blue-700:hover,
+        .hover\:bg-slate-800:hover {
+            background-color: var(--tech-blue-hover) !important;
+        }
+        .bg-emerald-500,
+        .bg-emerald-600,
+        .bg-emerald-400 {
+            background-color: var(--accent-green) !important;
+            color: var(--bg-white) !important;
+        }
+        .text-emerald-300,
+        .text-emerald-400,
+        .text-emerald-500 {
+            color: var(--accent-green) !important;
+        }
+        .border-emerald-500\/40,
+        .border-emerald-200 {
+            border-color: var(--accent-green) !important;
+        }
+        .bg-white\/90 {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+        }
+        .text-slate-600,
+        .text-slate-500,
+        .text-slate-400 {
+            color: var(--text-medium) !important;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-up { animation: fadeInUp 0.6s ease-out; }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 217, 255, 0.25);
+        }
+        .product-card img {
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+        }
+        .product-card img[src=""],
+        .product-card img:not([src]) {
+            display: none;
+        }
+        @keyframes shimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+        .shimmer-effect {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            background-size: 1000px 100%;
+            animation: shimmer 2s infinite;
+        }
+        .backdrop {
+            backdrop-filter: blur(8px);
+            background-color: rgba(15, 23, 42, 0.7);
+        }
+        .admin-panel-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 14, 39, 0.95);
+            backdrop-filter: blur(8px);
+            z-index: 50;
+            display: none;
+            padding: 24px 16px;
+            overflow-y: auto;
+        }
+        .admin-panel-overlay.active {
+            display: block;
+        }
+        .admin-panel-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(0, 217, 255, 0.2);
+        }
+        .admin-panel-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            z-index: 100;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .admin-panel-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: rotate(90deg);
+        }
+        .navbar.admin-navbar {
+            background: linear-gradient(135deg, #0a0e27 0%, #050816 100%) !important;
+            border-bottom: 1px solid rgba(0, 217, 255, 0.2);
+            box-shadow: 0 4px 20px rgba(0, 217, 255, 0.1);
+        }
+        .navbar.admin-navbar .navbar-brand {
+            color: #00d9ff !important;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        .table img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            border-radius: 8px;
+            background-color: white;
+            border: 2px solid #e2e8f0;
+            padding: 4px;
+            transition: transform 0.2s;
+        }
+        .table img:hover {
+            transform: scale(1.1);
+            border-color: #00d9ff;
+        }
+        .stat-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            border-radius: 16px;
+            padding: 20px;
+            border: 2px solid #e2e8f0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #0066ff, #00d9ff);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 217, 255, 0.15);
+            border-color: #00d9ff;
+        }
+        .stat-card:hover::before {
+            opacity: 1;
+        }
+        .stat-label {
+            font-size: 0.875rem;
+            color: #64748b;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .stat-card .text-success {
+            color: #00ff88 !important;
+        }
+        .stat-card .text-warning {
+            color: #f59e0b !important;
+        }
+        .stat-card .text-danger {
+            color: #ef4444 !important;
+        }
+        .image-preview-card {
+            border: 1px dashed #ced4da;
+            border-radius: 12px;
+            padding: 16px;
+            background: #fff;
+            text-align: center;
+            position: relative;
+            min-height: 240px;
+        }
+        .image-preview-label {
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-bottom: 8px;
+        }
+        .image-preview-card img {
+            max-width: 100%;
+            max-height: 200px;
+            object-fit: contain;
+            display: none;
+        }
+        .image-preview-empty {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+        .detail-chips {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-30 bg-gradient-to-r from-[#0a0e27] to-[#050816] border-b border-[#00d9ff]/20 backdrop-blur-md" style="box-shadow: 0 4px 20px rgba(0, 217, 255, 0.1);">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+            <!-- Logo y nombre -->
+            <div class="flex items-center gap-3 flex-shrink-0">
+                <img src="./Generated_image.png?v=1" alt="Logo Trisistem" class="w-9 h-9 object-contain">
+                <div>
+                    <p class="font-semibold text-white leading-tight">Trisistem</p>
+                    <p class="text-xs text-slate-300 -mt-0.5">Tienda exclusiva de tecnología</p>
+                </div>
+            </div>
+
+            <!-- Navegación -->
+            <div class="hidden lg:flex items-center gap-6 text-sm font-medium flex-shrink-0">
+                <a href="#inicio" class="text-white/90 hover:text-[#00d9ff] transition-colors hover:drop-shadow-[0_0_8px_rgba(0,217,255,0.6)] whitespace-nowrap">Inicio</a>
+                <a href="#productos" class="text-white/90 hover:text-[#00d9ff] transition-colors hover:drop-shadow-[0_0_8px_rgba(0,217,255,0.6)] whitespace-nowrap">Productos</a>
+                <a href="#contacto" class="text-white/90 hover:text-[#00d9ff] transition-colors hover:drop-shadow-[0_0_8px_rgba(0,217,255,0.6)] whitespace-nowrap">Contacto</a>
+            </div>
+            
+            <!-- Barra de búsqueda -->
+            <div class="hidden md:block relative search-container flex-1 max-w-md mx-4">
+                <input 
+                    type="text" 
+                    id="search-products" 
+                    placeholder="Buscar productos..." 
+                    class="w-full px-4 py-2 pr-10 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-[#00d9ff] focus:bg-white/20 transition-all text-sm"
+                >
+                <i class="fas fa-search absolute right-3 top-1/2 transform -translate-y-1/2 text-white/60"></i>
+                <div id="search-results" class="search-results"></div>
+            </div>
+
+            <!-- Información de usuario y acciones -->
+            <div class="flex items-center gap-3 flex-shrink-0">
+                <div id="user-info" class="hidden text-right text-xs">
+                    <p class="text-slate-300 leading-tight whitespace-nowrap text-[11px] mb-0.5">Sesión iniciada como</p>
+                    <p class="font-semibold text-white truncate max-w-[150px] text-sm leading-tight" id="user-name" title=""></p>
+                    <p class="text-[10px] text-slate-400 mt-0.5" id="user-role"></p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="login-btn" class="text-xs sm:text-sm font-semibold text-white border border-white/30 px-3 sm:px-4 py-1.5 rounded-lg hover:bg-white/10 hover:border-blue-400/50 transition-all whitespace-nowrap" onclick="openAuthModal('login')">
+                        Iniciar sesión
+                    </button>
+                    <button id="site-logout-btn" class="hidden text-xs sm:text-sm font-semibold text-white border border-white/30 px-3 sm:px-4 py-1.5 rounded-lg hover:bg-white/10 transition-all whitespace-nowrap" onclick="logout()">
+                        Cerrar sesión
+                    </button>
+                    <button id="admin-btn" class="hidden text-xs sm:text-sm font-semibold text-white border border-white/30 px-3 sm:px-4 py-1.5 rounded-lg hover:bg-white/10 transition-all whitespace-nowrap">
+                        Panel admin
+                    </button>
+                    <button class="relative flex items-center gap-1.5 bg-white hover:bg-slate-50 text-black text-xs sm:text-sm font-semibold px-3 sm:px-4 py-1.5 rounded-lg shadow-md transition-all border border-slate-200 whitespace-nowrap" onclick="toggleCart()">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4m-8 2a2 2 0 11-4 0 2 2 0 014 0"/>
+                        </svg>
+                        <span class="text-black hidden sm:inline">Carrito</span>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-gradient-to-r from-[#0066ff] to-[#00d9ff] text-white text-[10px] font-bold rounded-full w-5 h-5 flex items-center justify-center shadow-lg" style="box-shadow: 0 0 10px rgba(0,217,255,0.5);">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-0" id="inicio">
+        <!-- Hero -->
+        <section class="bg-gradient-to-br from-[#0a0e27] via-[#050816] to-[#0a0e27] text-white relative overflow-hidden pt-24 pb-32">
+            <!-- Efectos de fondo tecnológicos -->
+            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, rgba(0,217,255,0.4) 1px, transparent 0); background-size: 50px 50px;"></div>
+            <div class="absolute top-0 right-0 w-96 h-96 bg-[#0066ff] rounded-full mix-blend-screen opacity-10 blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-[#00d9ff] rounded-full mix-blend-screen opacity-10 blur-3xl"></div>
+            <!-- Elemento decorativo de transición -->
+            <div class="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-white via-slate-50 to-transparent"></div>
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="fade-in-up">
+                    <p class="inline-flex items-center gap-1.5 text-xs font-semibold bg-[#00d9ff]/20 text-[#00d9ff] px-4 py-1.5 rounded-full border border-[#00d9ff]/40 mb-4 backdrop-blur-sm shadow-lg shadow-[#00d9ff]/20">
+                        <span class="text-lg animate-pulse">⚡</span> Tecnología de última generación
+                    </p>
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-4">
+                        Todo lo que necesitas en <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] via-[#00f5ff] to-[#0066ff] animate-pulse" style="text-shadow: 0 0 30px rgba(0,217,255,0.5);">tecnología</span>, en un solo lugar.
+                    </h1>
+                    <p class="text-sm sm:text-base text-slate-300 mb-6 max-w-xl">
+                        Laptops, smartphones, periféricos y accesorios seleccionados cuidadosamente para ofrecerte el mejor rendimiento, calidad y garantía.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <button class="bg-gradient-to-r from-[#0066ff] to-[#00d9ff] hover:from-[#0052cc] hover:to-[#00b8d9] text-white font-semibold px-6 py-3 rounded-lg text-sm shadow-lg shadow-[#00d9ff]/40 transition-all transform hover:scale-105 hover:shadow-xl hover:shadow-[#00d9ff]/60" onclick="document.getElementById('productos').scrollIntoView({behavior:'smooth'})" style="box-shadow: 0 0 20px rgba(0,217,255,0.4);">
+                            Ver catálogo
+                        </button>
+                        <button class="border-2 border-[#00d9ff]/50 hover:border-[#00d9ff] hover:bg-[#00d9ff]/10 backdrop-blur-sm text-sm font-semibold px-6 py-3 rounded-lg text-white transition-all transform hover:scale-105 hover:shadow-lg hover:shadow-[#00d9ff]/30" onclick="openAuthModal('register')">
+                            Crear cuenta
+                        </button>
+                    </div>
+                    <div class="mt-6 flex flex-wrap gap-4 text-xs">
+                        <div class="flex items-center gap-2 bg-[#00d9ff]/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-[#00d9ff]/30 shadow-lg shadow-[#00d9ff]/20">
+                        <span class="text-[#00ff88] font-bold">✓</span> <span class="text-slate-200">Garantía oficial</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-[#00d9ff]/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-[#00d9ff]/30 shadow-lg shadow-[#00d9ff]/20">
+                        <span class="text-[#00ff88] font-bold">✓</span> <span class="text-slate-200">Envíos a todo el país</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-[#00d9ff]/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-[#00d9ff]/30 shadow-lg shadow-[#00d9ff]/20">
+                        <span class="text-[#00ff88] font-bold">✓</span> <span class="text-slate-200">Soporte especializado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative hidden md:block">
+                    <div class="absolute -inset-6 bg-[#00d9ff]/20 rounded-3xl blur-3xl"></div>
+                    <div class="relative bg-slate-900/40 backdrop-blur-md border border-[#00d9ff]/30 rounded-3xl p-6 grid grid-cols-2 gap-4 shadow-2xl" style="box-shadow: 0 0 40px rgba(0,217,255,0.2);">
+                        <div class="space-y-4">
+                            <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#0066ff]/30 to-[#00d9ff]/30 backdrop-blur-sm border border-[#00d9ff]/40 flex items-center justify-center text-5xl hover:scale-105 transition-transform shadow-lg" style="box-shadow: 0 0 20px rgba(0,217,255,0.3);">
+                                💻
+                            </div>
+                            <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#8b5cf6]/30 to-[#00d9ff]/30 backdrop-blur-sm border border-[#8b5cf6]/40 flex items-center justify-center text-4xl hover:scale-105 transition-transform shadow-lg" style="box-shadow: 0 0 20px rgba(139,92,246,0.3);">
+                                🎧
+                            </div>
+                        </div>
+                        <div class="space-y-4 mt-6">
+                            <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#00ff88]/30 to-[#00d9ff]/30 backdrop-blur-sm border border-[#00ff88]/40 flex items-center justify-center text-4xl hover:scale-105 transition-transform shadow-lg" style="box-shadow: 0 0 20px rgba(0,255,136,0.3);">
+                                📱
+                            </div>
+                            <div class="rounded-2xl bg-gradient-to-br from-slate-900/90 to-[#0a0e27]/90 backdrop-blur-sm border border-[#00d9ff]/40 p-4 text-xs space-y-2 shadow-xl" style="box-shadow: 0 0 25px rgba(0,217,255,0.3);">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-[#00d9ff] text-lg animate-pulse">⚡</span>
+                                    <p class="font-bold text-white">Stock en tiempo real</p>
+                                </div>
+                                <p class="text-slate-300 leading-relaxed">Actualizamos nuestros productos y precios cada día para ofrecerte siempre la mejor oferta.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos -->
+        <section id="productos" class="bg-gradient-to-b from-white via-slate-50/30 to-white border-t-2 border-slate-200 relative">
+            <!-- Separador decorativo -->
+            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#00d9ff] to-transparent opacity-30"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-20">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-10 gap-6">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#0066ff] to-[#00d9ff] flex items-center justify-center shadow-lg" style="box-shadow: 0 0 20px rgba(0,217,255,0.3);">
+                                <span class="text-2xl">🛍️</span>
+                            </div>
+                            <div>
+                                <h2 class="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-slate-900 to-slate-700 bg-clip-text text-transparent">Catálogo de productos</h2>
+                                <p class="text-sm text-slate-600 mt-1">Sólo productos de tecnología: nada más.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs sm:text-sm">
+                        <button class="filter-btn bg-gradient-to-r from-[#0066ff] to-[#00d9ff] text-white px-5 py-2.5 rounded-xl transition-all hover:from-[#0052cc] hover:to-[#00b8d9] shadow-lg hover:shadow-xl font-bold" data-filter="all" style="box-shadow: 0 0 20px rgba(0,217,255,0.4);">Todos</button>
+                        <button class="filter-btn bg-white border-2 border-slate-200 text-slate-700 px-5 py-2.5 rounded-xl transition-all hover:bg-[#00d9ff]/10 hover:text-[#0066ff] hover:border-[#00d9ff] hover:shadow-md font-semibold" data-filter="accessories">Accesorios</button>
+                        <button class="filter-btn bg-white border-2 border-slate-200 text-slate-700 px-5 py-2.5 rounded-xl transition-all hover:bg-[#00d9ff]/10 hover:text-[#0066ff] hover:border-[#00d9ff] hover:shadow-md font-semibold" data-filter="ofertas">
+                            <span class="inline-flex items-center gap-1.5">
+                                🔥 Ofertas
+                            </span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Barra de búsqueda móvil -->
+                <div class="md:hidden mb-6 relative search-container">
+                    <input 
+                        type="text" 
+                        id="search-products-mobile" 
+                        placeholder="Buscar productos..." 
+                        class="w-full px-4 py-2 pr-10 rounded-lg bg-white border-2 border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#00d9ff] focus:border-[#00d9ff] transition-all"
+                    >
+                    <i class="fas fa-search absolute right-3 top-1/2 transform -translate-y-1/2 text-slate-400"></i>
+                    <div id="search-results-mobile" class="search-results"></div>
+                </div>
+                
+                <div id="products-grid" class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Rellenado por JS -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contacto -->
+        <section id="contacto" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 bg-gradient-to-b from-slate-50 to-white">
+            <div class="grid md:grid-cols-2 gap-10 items-start">
+                <div>
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="text-2xl">💬</span>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">¿Necesitas asesoramiento técnico?</h2>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-4">
+                        Nuestro equipo puede ayudarte a elegir el equipo perfecto según tu presupuesto y necesidades.
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-700">
+                        <li class="flex items-start gap-2"><span class="text-[#00d9ff] font-bold">•</span> Soporte para profesionales, estudiantes y gaming.</li>
+                        <li class="flex items-start gap-2"><span class="text-[#00d9ff] font-bold">•</span> Configuración inicial y migración de datos.</li>
+                        <li class="flex items-start gap-2"><span class="text-[#00d9ff] font-bold">•</span> Garantía y gestión de RMA con fabricantes.</li>
+                    </ul>
+                </div>
+                <form class="bg-white border border-slate-200 rounded-2xl p-5 shadow-lg space-y-3" onsubmit="sendWhatsapp(event)">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nombre</label>
+                        <input id="contact-name" type="text" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#00d9ff] focus:border-[#00d9ff] transition-all" placeholder="Tu nombre">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Correo</label>
+                        <input id="contact-email" type="email" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#00d9ff] focus:border-[#00d9ff] transition-all" placeholder="tucorreo@ejemplo.com">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Mensaje</label>
+                        <textarea id="contact-message" rows="3" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#00d9ff] focus:border-[#00d9ff] transition-all" placeholder="Cuéntanos qué estás buscando..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-[#0066ff] to-[#00d9ff] hover:from-[#0052cc] hover:to-[#00b8d9] text-white text-sm font-semibold py-2.5 rounded-lg transition-all transform hover:scale-[1.02] shadow-md" style="box-shadow: 0 0 20px rgba(0,217,255,0.3);">
+                        Enviar consulta
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative overflow-hidden">
+        <!-- Efecto de fondo tecnológico -->
+        <div class="absolute inset-0 bg-gradient-to-b from-[#0a0e27] to-[#050816]"></div>
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, rgba(0,217,255,0.3) 1px, transparent 0); background-size: 40px 40px;"></div>
+        
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-[#0066ff] to-[#00d9ff] rounded-lg flex items-center justify-center shadow-lg shadow-[#00d9ff]/30">
+                            <span class="text-white font-bold text-lg">T</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold text-lg">Trisistem</h3>
+                            <p class="text-[#00d9ff] text-xs">Tecnología de última generación</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 text-sm mb-4 leading-relaxed">
+                        Especialistas en tecnología. Ofrecemos laptops, smartphones, periféricos y accesorios seleccionados con garantía oficial y soporte especializado.
+                    </p>
+                    <p class="text-slate-400 text-xs italic">
+                        Sólo productos de tecnología: nada de moda, hogar ni otros rubros.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Enlaces</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="text-slate-300 hover:text-[#00d9ff] transition-colors text-sm flex items-center gap-2 group">
+                            <span class="w-1 h-1 bg-[#00d9ff] rounded-full group-hover:shadow-[0_0_6px_#00d9ff] transition-all"></span>
+                            Inicio
+                        </a></li>
+                        <li><a href="#productos" class="text-slate-300 hover:text-[#00d9ff] transition-colors text-sm flex items-center gap-2 group">
+                            <span class="w-1 h-1 bg-[#00d9ff] rounded-full group-hover:shadow-[0_0_6px_#00d9ff] transition-all"></span>
+                            Productos
+                        </a></li>
+                        <li><a href="#contacto" class="text-slate-300 hover:text-[#00d9ff] transition-colors text-sm flex items-center gap-2 group">
+                            <span class="w-1 h-1 bg-[#00d9ff] rounded-full group-hover:shadow-[0_0_6px_#00d9ff] transition-all"></span>
+                            Contacto
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Información -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Información</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <i class="fas fa-shield-alt text-[#00d9ff] mt-0.5"></i>
+                            <span>Garantía oficial</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <i class="fas fa-truck text-[#00d9ff] mt-0.5"></i>
+                            <span>Envíos nacionales</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <i class="fas fa-headset text-[#00d9ff] mt-0.5"></i>
+                            <span>Soporte técnico</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <i class="fas fa-clock text-[#00d9ff] mt-0.5"></i>
+                            <span>Stock en tiempo real</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sección de Ubicación con Mapa -->
+            <div class="border-t border-slate-700/50 my-8 pt-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Información de contacto y dirección -->
+                    <div>
+                        <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider flex items-center gap-2">
+                            <i class="fas fa-map-marker-alt text-[#00d9ff]"></i>
+                            Ubicación
+                        </h4>
+                        <div class="space-y-3 text-sm text-slate-300">
+                            <p class="flex items-start gap-2">
+                                <i class="fas fa-building text-[#00d9ff] mt-1"></i>
+                                <span>Trisistem - Local Principal</span>
+                            </p>
+                            <p class="flex items-start gap-2">
+                                <i class="fas fa-map-pin text-[#00d9ff] mt-1"></i>
+                                <span>Francisco Fondar, 85000 Trinidad, Departamento de Flores</span>
+                            </p>
+                            <p class="flex items-start gap-2">
+                                <i class="fas fa-phone text-[#00d9ff] mt-1"></i>
+                                <span>+598 2XXX XXXX</span>
+                            </p>
+                            <p class="flex items-start gap-2">
+                                <i class="fas fa-clock text-[#00d9ff] mt-1"></i>
+                                <span>Lun - Vie: 9:00 - 18:00<br>Sab: 9:00 - 13:00</span>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Mapa de Google Maps -->
+                    <div>
+                        <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider flex items-center gap-2">
+                            <i class="fas fa-map text-[#00d9ff]"></i>
+                            Cómo llegar
+                        </h4>
+                        <div class="rounded-lg overflow-hidden border-2 border-[#00d9ff]/30 shadow-lg" style="box-shadow: 0 0 20px rgba(0,217,255,0.2);">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d831.6351258605097!2d-56.8977427894051!3d-33.51333015785376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a6a12c0f975101%3A0x763c9d360635d70!2sTRISISTEM.srl!5e0!3m2!1ses-419!2suy!4v1770818679394!5m2!1ses-419!2suy"
+                                width="100%" 
+                                height="250" 
+                                style="border:0; display: block;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                class="w-full"
+                            ></iframe>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-2 text-center">
+                            <a href="https://www.google.com/maps/search/?api=1&query=-33.51333015785376,-56.8977427894051" target="_blank" class="text-[#00d9ff] hover:text-[#00f5ff] transition-colors">
+                                Abrir en Google Maps <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Línea divisoria -->
+            <div class="border-t border-slate-700/50 my-8"></div>
+
+            <!-- Copyright -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+                <p class="text-slate-400">
+                    &copy; 2026 Trisistem. Todos los derechos reservados.
+                </p>
+                <div class="flex items-center gap-4">
+                    <span class="text-slate-500">Desarrollado con</span>
+                    <span class="text-[#00d9ff] animate-pulse">⚡</span>
+                    <span class="text-slate-500">tecnología</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Volver Arriba -->
+    <button id="back-to-top" class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal Detalle de Producto -->
+    <div id="product-detail-modal" class="custom-modal"></div>
+
+    <!-- Modal Auth -->
+    <div id="auth-modal" class="backdrop fixed inset-0 hidden items-center justify-center z-40 px-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-6 relative">
+            <button class="absolute top-3 right-3 text-slate-400 hover:text-slate-600" onclick="closeAuthModal()">&times;</button>
+            <h2 id="auth-title" class="text-xl font-bold text-slate-900 mb-1">Iniciar sesión</h2>
+            <p id="auth-subtitle" class="text-xs text-slate-500 mb-5">Accede con tu cuenta para guardar tus compras.</p>
+            <form id="auth-form" class="space-y-3 text-sm" onsubmit="handleAuthSubmit(event)">
+                <div>
+                    <label id="auth-identity-label" class="block text-xs font-semibold text-slate-600 mb-1">Correo o usuario</label>
+                    <input id="auth-identity" type="text" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-600 mb-1">Contraseña</label>
+                    <input id="auth-password" type="password" minlength="4" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#00d9ff] focus:border-[#00d9ff] transition-all">
+                </div>
+                <p id="auth-error" class="text-xs text-red-500 h-4"></p>
+                <button type="submit" class="w-full bg-gradient-to-r from-[#0066ff] to-[#00d9ff] hover:from-[#0052cc] hover:to-[#00b8d9] text-white font-semibold py-2.5 rounded-lg transition-all transform hover:scale-[1.02] shadow-md" style="box-shadow: 0 0 20px rgba(0,217,255,0.3);">
+                    <span id="auth-submit-text">Entrar</span>
+                </button>
+            </form>
+            <p class="mt-4 text-xs text-slate-600 text-center">
+                <span id="auth-switch-text">¿No tienes cuenta?</span>
+                <button class="text-[#00d9ff] hover:text-[#00f5ff] font-semibold transition-colors hover:drop-shadow-[0_0_6px_rgba(0,217,255,0.6)]" onclick="toggleAuthMode()">Crear una cuenta</button>
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal Carrito -->
+    <div id="cart-modal" class="backdrop fixed inset-0 hidden items-center justify-center z-40 px-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[80vh] overflow-hidden flex flex-col border border-slate-200">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-slate-200 bg-gradient-to-r from-slate-50 to-white">
+                <h2 class="text-base sm:text-lg font-bold text-slate-900">Tu carrito</h2>
+                <button class="text-slate-400 hover:text-slate-900 hover:bg-slate-100 rounded-full w-8 h-8 flex items-center justify-center transition-all" onclick="toggleCart()">&times;</button>
+            </div>
+            <div id="cart-items" class="flex-1 overflow-y-auto p-4 space-y-3 text-sm bg-white">
+                <!-- Items -->
+            </div>
+            <div class="border-t border-slate-200 p-5 bg-slate-50 space-y-3">
+                <div class="flex items-center justify-between text-base font-bold">
+                    <span class="text-slate-700">Total</span>
+                    <span id="cart-total" class="text-slate-900 text-lg">$0,00</span>
+                </div>
+                <button class="w-full bg-gradient-to-r from-[#0066ff] to-[#00d9ff] hover:from-[#0052cc] hover:to-[#00b8d9] text-white text-sm font-semibold py-3 rounded-lg transition-all transform hover:scale-[1.02] shadow-lg" onclick="checkout()" style="box-shadow: 0 0 20px rgba(0,217,255,0.3);">
+                    Finalizar compra
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Panel Admin integrado -->
+    <div id="admin-panel-overlay" class="admin-panel-overlay" aria-hidden="true">
+        <div class="admin-panel-container">
+            <button class="btn btn-light admin-panel-close" id="admin-panel-close" type="button" aria-label="Cerrar">×</button>
+            <nav class="navbar admin-navbar navbar-dark shadow-sm">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">
+                        <i class="fas fa-shield-alt me-2"></i>Trisistem - Panel de Administración
+                    </a>
+                </div>
+            </nav>
+
+            <div class="container mt-3">
+                <div class="alert alert-warning d-none" id="auth-warning" role="alert">
+                    Acceso restringido. Iniciá sesión como administrador.
+                </div>
+            </div>
+
+            <div class="container mt-4 pb-5">
+                <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+                    <div>
+                        <h2 class="mb-1 fw-bold" style="color: #0f172a; font-size: 1.75rem;">Gestión de Productos</h2>
+                        <p class="text-muted mb-0" style="color: #64748b;">Administra el catálogo, stock y estado.</p>
+                    </div>
+                    <button class="btn btn-primary border-0 shadow-lg" id="add-product-btn" style="background: linear-gradient(135deg, #0066ff 0%, #00d9ff 100%); padding: 10px 20px; font-weight: 600; border-radius: 10px; transition: all 0.3s;" onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 0 25px rgba(0,217,255,0.4)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.15)'">
+                        <i class="fas fa-plus me-2"></i> Añadir Nuevo Producto
+                    </button>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <span class="stat-label">Total</span>
+                            <span class="stat-value" id="stat-total">0</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <span class="stat-label">Activos</span>
+                            <span class="stat-value text-success" id="stat-active">0</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <span class="stat-label">Pausados</span>
+                            <span class="stat-value text-warning" id="stat-paused">0</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <span class="stat-label">Agotados</span>
+                            <span class="stat-value text-danger" id="stat-out">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-4 align-items-end">
+                    <div class="col-md-5">
+                        <label for="search-input" class="form-label fw-semibold" style="color: #334155;">Buscar</label>
+                        <input type="text" class="form-control border-2" id="search-input" placeholder="Buscar por nombre o ID" style="border-color: #e2e8f0; border-radius: 10px; padding: 10px 15px; transition: all 0.3s;" onfocus="this.style.borderColor='#00d9ff'; this.style.boxShadow='0 0 0 3px rgba(0,217,255,0.1)'" onblur="this.style.borderColor='#e2e8f0'; this.style.boxShadow='none'">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="filter-category" class="form-label fw-semibold" style="color: #334155;">Categoría</label>
+                        <select class="form-select border-2" id="filter-category" style="border-color: #e2e8f0; border-radius: 10px; padding: 10px 15px; transition: all 0.3s;" onfocus="this.style.borderColor='#00d9ff'; this.style.boxShadow='0 0 0 3px rgba(0,217,255,0.1)'" onblur="this.style.borderColor='#e2e8f0'; this.style.boxShadow='none'">
+                            <option value="all" selected>Todas</option>
+                            <option value="accessories">Accesorio</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="filter-status" class="form-label fw-semibold" style="color: #334155;">Estado</label>
+                        <select class="form-select border-2" id="filter-status" style="border-color: #e2e8f0; border-radius: 10px; padding: 10px 15px; transition: all 0.3s;" onfocus="this.style.borderColor='#00d9ff'; this.style.boxShadow='0 0 0 3px rgba(0,217,255,0.1)'" onblur="this.style.borderColor='#e2e8f0'; this.style.boxShadow='none'">
+                            <option value="all" selected>Todos</option>
+                            <option value="activo">Activo</option>
+                            <option value="pausado">Pausado</option>
+                            <option value="agotado">Agotado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="table-responsive rounded-3 overflow-hidden border border-slate-200 shadow-sm">
+                    <table class="table table-hover align-middle mb-0">
+                        <caption class="visually-hidden">Listado de productos</caption>
+                        <thead style="background: linear-gradient(135deg, #0a0e27 0%, #050816 100%);">
+                            <tr>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">ID</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Imagen</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Nombre</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Categoría</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Precio</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Stock</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Estado</th>
+                                <th class="text-white fw-semibold border-0 py-3" style="color: #00d9ff !important;">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-table-body" class="bg-white"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel"></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="product-form" novalidate>
+                                <input type="hidden" id="product-id">
+                                <div class="row g-4">
+                                    <div class="col-md-7">
+                                        <div class="mb-3">
+                                            <label for="product-name" class="form-label">Nombre</label>
+                                            <input type="text" class="form-control" id="product-name" required placeholder="Ej: Laptop HP 15 8GB RAM">
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="product-category" class="form-label">Categoría</label>
+                                                <select class="form-select" id="product-category" required>
+                                                    <option value="accessories" selected>Accesorio</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label for="product-status" class="form-label">Estado</label>
+                                                <select class="form-select" id="product-status" required>
+                                                    <option value="activo">Activo</option>
+                                                    <option value="pausado">Pausado</option>
+                                                    <option value="agotado">Agotado</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-8 mb-3">
+                                                <label for="product-price" class="form-label">Precio</label>
+                                                <input type="number" step="0.01" class="form-control" id="product-price" required placeholder="Ej: 1299.99">
+                                            </div>
+                                            <div class="col-md-4 mb-3">
+                                                <label for="product-currency" class="form-label">Moneda</label>
+                                                <select class="form-select" id="product-currency" required>
+                                                    <option value="USD">USD</option>
+                                                    <option value="UYU">UYU</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="product-discount" class="form-label">Descuento (%)</label>
+                                                <input type="number" step="0.01" min="0" max="100" class="form-control" id="product-discount" placeholder="Ej: 15 (15% de descuento)" value="0">
+                                                <div class="form-text">Ingresa un porcentaje de descuento (0-100). Deja en 0 si no hay descuento.</div>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label for="product-stock" class="form-label">Stock</label>
+                                                <input type="number" class="form-control" id="product-stock" required min="0" placeholder="Ej: 5">
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="product-img" class="form-label">URL de la Imagen Principal</label>
+                                            <div class="input-group">
+                                                <input type="text" class="form-control" id="product-img" required placeholder="https://ejemplo.com/imagen.jpg" pattern="https?://.+" title="Ingresa una URL válida que comience con http:// o https://">
+                                                <button class="btn btn-outline-secondary" type="button" id="preview-image-btn">Ver</button>
+                                            </div>
+                                            <div class="form-text">
+                                                <strong>URLs de imágenes aceptadas:</strong> Google Images, iplace.com.uy, y cualquier URL externa válida (http:// o https://). 
+                                                <br>Se aceptan URLs con parámetros de consulta.
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="product-details" class="form-label">Detalles</label>
+                                            <textarea class="form-control" id="product-details" rows="4" placeholder="<li>Detalle 1</li><li>Detalle 2</li>"></textarea>
+                                            <div class="detail-chips mt-2">
+                                                <button type="button" class="btn btn-outline-secondary btn-sm detail-chip" data-detail="Garantía 12 meses">Garantía 12 meses</button>
+                                                <button type="button" class="btn btn-outline-secondary btn-sm detail-chip" data-detail="Envío en 24/48hs">Envío 24/48hs</button>
+                                                <button type="button" class="btn btn-outline-secondary btn-sm detail-chip" data-detail="Stock inmediato">Stock inmediato</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <div class="image-preview-card">
+                                            <div class="image-preview-label">Vista previa</div>
+                                            <img id="product-img-preview" src="" alt="Vista previa del producto">
+                                            <div class="image-preview-empty" id="image-preview-empty">Agregá una URL para ver la imagen.</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                            <button type="submit" class="btn btn-primary" form="product-form">Guardar Cambios</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts modulares -->
+    <!-- Para Vercel: descomenta y pon la URL de tu API (donde subas la carpeta api/ y la BD) -->
+    <!-- <script>window.API_BASE_URL = 'https://tu-api.ejemplo.com/';</script> -->
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/product-detail.js"></script>
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const API = {
+            publicProducts: 'api/public_products.php',
+            adminProducts: 'api/get_products.php',
+            login: 'api/login.php',
+            session: 'api/session.php',
+            logout: 'api/logout.php',
+            register: 'api/register.php',
+            manage: 'api/manage_product.php',
+            delete: 'api/delete_product.php'
+        };
+
+        const categoryLabels = {
+            accessories: 'Accesorio'
+        };
+
+
+        let products = [];
+        let cart = [];
+        let currentFilter = 'all';
+        let currentUser = null;
+        let adminSession = { loggedIn: false, csrfToken: '' };
+        let authMode = 'login';
+        let adminProducts = [];
+        let productModalInstance = null;
+        let statusResetTimer = null;
+
+        const ensureRuntimeErrorBox = () => {
+            let box = document.getElementById('runtime-error');
+            if (box) return box;
+            box = document.createElement('div');
+            box.id = 'runtime-error';
+            box.className = 'alert alert-danger mt-3';
+            box.style.display = 'none';
+            const container = document.querySelector('.container') || document.body;
+            container.appendChild(box);
+            return box;
+        };
+
+        const showRuntimeError = (message) => {
+            const box = ensureRuntimeErrorBox();
+            box.textContent = message;
+            box.style.display = 'block';
+            forceCloseBootstrapBackdrops();
+        };
+
+        const getFormStatusEl = () => {
+            let el = document.getElementById('product-form-status');
+            if (el) return el;
+            el = document.createElement('div');
+            el.id = 'product-form-status';
+            el.className = 'small text-muted mt-2';
+            const form = document.getElementById('product-form');
+            if (form) form.appendChild(el);
+            return el;
+        };
+
+        const setFormStatus = (message, tone = 'muted') => {
+            const el = getFormStatusEl();
+            if (!el) return;
+            el.textContent = message;
+            el.className = `small mt-2 text-${tone}`;
+            if (statusResetTimer) clearTimeout(statusResetTimer);
+            if (message) {
+                statusResetTimer = setTimeout(() => {
+                    el.textContent = '';
+                    el.className = 'small text-muted mt-2';
+                }, 4000);
+            }
+        };
+
+        const forceCloseBootstrapBackdrops = () => {
+            document.querySelectorAll('.modal-backdrop').forEach(backdrop => backdrop.remove());
+            document.body.classList.remove('modal-open');
+            document.body.style.removeProperty('overflow');
+            document.body.style.removeProperty('padding-right');
+        };
+
+        const getBootstrapModal = () => {
+            if (!window.bootstrap?.Modal) {
+                showRuntimeError('Bootstrap no se cargó. Revisa la conexión a internet o usa los archivos locales.');
+                return null;
+            }
+            if (!productModalInstance) {
+                const modalEl = document.getElementById('productModal');
+                if (!modalEl) {
+                    showRuntimeError('No se encontró el modal de productos.');
+                    return null;
+                }
+                productModalInstance = new bootstrap.Modal(modalEl);
+            }
+            return productModalInstance;
+        };
+
+        const safeHideProductModal = () => {
+            if (productModalInstance) {
+                productModalInstance.hide();
+            }
+            forceCloseBootstrapBackdrops();
+        };
+
+        const stripHtml = (value) => {
+            if (!value) return '';
+            let cleaned = value.replace(/<[^>]*>/g, '').trim();
+            // Limpiar espacios múltiples y caracteres extraños
+            cleaned = cleaned.replace(/\s+/g, ' ');
+            cleaned = cleaned.replace(/[^\w\s\.,;:!?()\-/áéíóúÁÉÍÓÚñÑ]/g, '');
+            return cleaned;
+        };
+
+        const formatPrice = (value, currency = 'USD') => {
+            const number = Number(value || 0);
+            const formatted = number.toLocaleString('es-UY', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            return currency ? `${formatted} ${currency}` : formatted;
+        };
+
+        const calculatePriceWithDiscount = (price, discount) => {
+            const discountValue = Number(discount || 0);
+            if (discountValue <= 0) return price;
+            return price * (1 - discountValue / 100);
+        };
+
+        const fetchJson = async (url, options = {}) => {
+            const { timeoutMs = 10000, ...fetchOptions } = options;
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+            try {
+                const response = await fetch(url, {
+                    credentials: 'same-origin',
+                    headers: { 'Content-Type': 'application/json', ...(fetchOptions.headers || {}) },
+                    signal: controller.signal,
+                    ...fetchOptions
+                });
+                let data = {};
+                try {
+                    const text = await response.text();
+                    if (text) {
+                        data = JSON.parse(text);
+                    }
+                } catch (e) {
+                    console.error('Error parseando JSON:', e);
+                    data = { status: 'error', message: 'Respuesta inválida del servidor (no es JSON válido)' };
+                }
+                return { response, data };
+            } finally {
+                clearTimeout(timeoutId);
+            }
+        };
+
+        const updateUserUI = () => {
+            const info = document.getElementById('user-info');
+            const name = document.getElementById('user-name');
+            const role = document.getElementById('user-role');
+            const loginBtn = document.getElementById('login-btn');
+            const logoutBtn = document.getElementById('site-logout-btn');
+            const adminBtn = document.getElementById('admin-btn');
+
+            if (currentUser) {
+                info.classList.remove('hidden');
+                name.textContent = currentUser.email || currentUser.username || 'Usuario';
+                role.textContent = currentUser.role === 'administrador' ? 'Rol: Admin' : 'Rol: Usuario';
+                loginBtn.classList.add('hidden');
+                logoutBtn.classList.remove('hidden');
+                if (currentUser.role === 'administrador') {
+                    adminBtn.classList.remove('hidden');
+                } else {
+                    adminBtn.classList.add('hidden');
+                }
+            } else {
+                info.classList.add('hidden');
+                name.textContent = '';
+                role.textContent = '';
+                loginBtn.classList.remove('hidden');
+                logoutBtn.classList.add('hidden');
+                adminBtn.classList.add('hidden');
+            }
+        };
+
+        const setCurrentUser = (user) => {
+            currentUser = user;
+            updateUserUI();
+        };
+
+        const checkSession = async () => {
+            const { response, data } = await fetchJson(API.session);
+            if (response.ok && data.logged_in && data.user) {
+                setCurrentUser(data.user);
+                if (data.user.role === 'administrador') {
+                    adminSession = { loggedIn: true, csrfToken: data.csrf_token || '' };
+                } else {
+                    adminSession = { loggedIn: false, csrfToken: '' };
+                }
+                return true;
+            }
+            adminSession = { loggedIn: false, csrfToken: '' };
+            setCurrentUser(null);
+            return false;
+        };
+
+        const openAuthModal = (mode) => {
+            authMode = mode;
+            const modal = document.getElementById('auth-modal');
+            const error = document.getElementById('auth-error');
+            error.textContent = '';
+            document.getElementById('auth-form').reset();
+            updateAuthUI();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        };
+
+        const closeAuthModal = () => {
+            const modal = document.getElementById('auth-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        };
+
+        const toggleAuthMode = () => {
+            authMode = authMode === 'login' ? 'register' : 'login';
+            updateAuthUI();
+        };
+
+        const updateAuthUI = () => {
+            const title = document.getElementById('auth-title');
+            const subtitle = document.getElementById('auth-subtitle');
+            const submitText = document.getElementById('auth-submit-text');
+            const switchText = document.getElementById('auth-switch-text');
+            const identityLabel = document.getElementById('auth-identity-label');
+            const identityInput = document.getElementById('auth-identity');
+
+            if (authMode === 'login') {
+                title.textContent = 'Iniciar sesión';
+                subtitle.textContent = 'Accede con tu cuenta para guardar tus compras.';
+                submitText.textContent = 'Entrar';
+                identityLabel.textContent = 'Correo o usuario';
+                identityInput.placeholder = 'tucorreo@ejemplo.com';
+                switchText.textContent = '¿No tienes cuenta?';
+            } else {
+                title.textContent = 'Crear cuenta';
+                subtitle.textContent = 'Regístrate para guardar tus datos de compra.';
+                submitText.textContent = 'Registrarme';
+                identityLabel.textContent = 'Correo o usuario';
+                identityInput.placeholder = 'tucorreo@ejemplo.com';
+                switchText.textContent = '¿Ya tienes cuenta?';
+            }
+            switchText.parentElement.classList.remove('hidden');
+        };
+
+        const handleAuthSubmit = async (ev) => {
+            ev.preventDefault();
+            const identity = document.getElementById('auth-identity').value.trim();
+            const password = document.getElementById('auth-password').value;
+            const error = document.getElementById('auth-error');
+            error.textContent = '';
+
+            if (!identity || !password) {
+                error.textContent = 'Completa todos los campos.';
+                return;
+            }
+            if (password.length < 4) {
+                error.textContent = 'La contraseña debe tener al menos 4 caracteres.';
+                return;
+            }
+
+            const endpoint = authMode === 'login' ? API.login : API.register;
+            const { response, data } = await fetchJson(endpoint, {
+                method: 'POST',
+                body: JSON.stringify({ identity, password })
+            });
+            if (!response.ok || !data.success) {
+                error.textContent = data.message || 'No se pudo iniciar sesión.';
+                return;
+            }
+            if (data.user) {
+                setCurrentUser(data.user);
+                if (data.user.role === 'administrador') {
+                    adminSession = { loggedIn: true, csrfToken: data.csrf_token || '' };
+                } else {
+                    adminSession = { loggedIn: false, csrfToken: '' };
+                }
+            }
+            closeAuthModal();
+            if (authMode === 'register') {
+                showToast('Cuenta creada correctamente. Sesión iniciada.', 'success');
+            }
+        };
+
+        const logout = async () => {
+            await fetchJson(API.logout, { method: 'POST' });
+            adminSession = { loggedIn: false, csrfToken: '' };
+            setCurrentUser(null);
+        };
+
+        const renderProducts = (filter) => {
+            const grid = document.getElementById('products-grid');
+            let filtered;
+            if (filter === 'ofertas') {
+                // Filtrar solo productos con descuento mayor a 0
+                filtered = products.filter(p => {
+                    const discount = Number(p.discount || 0);
+                    return discount > 0 && p.status === 'activo' && p.stock > 0;
+                });
+            } else {
+                // Filtro normal por categoría
+                filtered = products.filter(p => filter === 'all' || p.category === filter);
+            }
+            if (!filtered.length) {
+                const message = filter === 'ofertas' 
+                    ? 'No hay ofertas disponibles en este momento. Vuelve pronto para encontrar las mejores promociones.'
+                    : 'No encontramos productos en esta categoría. Prueba con otro filtro o vuelve más tarde.';
+                const icon = filter === 'ofertas' ? '🔥' : '🔍';
+                grid.innerHTML = `
+                    <div class="col-span-full flex flex-col items-center justify-center py-16 px-6 bg-gradient-to-br from-slate-50 to-white rounded-2xl border-2 border-dashed border-slate-300">
+                        <div class="text-6xl mb-4">${icon}</div>
+                        <h3 class="text-lg font-semibold text-slate-700 mb-2">${filter === 'ofertas' ? 'No hay ofertas disponibles' : 'No hay productos disponibles'}</h3>
+                        <p class="text-sm text-slate-500 text-center max-w-md">${message}</p>
+                    </div>
+                `;
+                return;
+            }
+            grid.innerHTML = filtered.map(p => {
+                const cleanDetails = stripHtml(p.details || '').replace(/\s+/g, ' ').trim();
+                const formattedDetails = cleanDetails || 'Producto disponible en stock.';
+                const currency = p.currency || 'USD';
+                // Asegurar que la URL de imagen esté codificada correctamente
+                let imgUrl = (p.img || '').trim();
+                
+                // Escapar correctamente la URL para HTML
+                const escapeHtml = (str) => {
+                    if (!str) return '';
+                    return str
+                        .replace(/&/g, '&amp;')
+                        .replace(/</g, '&lt;')
+                        .replace(/>/g, '&gt;')
+                        .replace(/"/g, '&quot;')
+                        .replace(/'/g, '&#039;');
+                };
+                
+                const escapedImgUrl = imgUrl ? escapeHtml(imgUrl) : '';
+                const escapedName = escapeHtml(p.name || '');
+                
+                return `
+                <article class="product-card bg-white border-2 border-slate-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#00d9ff] transition-all group">
+                    <div class="relative h-56 bg-gradient-to-br from-slate-50 via-slate-100 to-slate-50 overflow-hidden">
+                        ${imgUrl ? `
+                        <img 
+                            src="${escapedImgUrl}" 
+                            alt="${escapedName}" 
+                            class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
+                            loading="lazy"
+                            onerror="this.onerror=null; this.style.display='none'; const fallback = this.nextElementSibling; if(fallback) fallback.style.display='flex';"
+                        >
+                        <div class="hidden w-full h-full items-center justify-center bg-slate-100">
+                            <div class="text-center p-4">
+                                <div class="text-4xl mb-2">🖼️</div>
+                                <p class="text-xs text-slate-500">Imagen no disponible</p>
+                            </div>
+                        </div>
+                        ` : `
+                        <div class="w-full h-full flex items-center justify-center bg-slate-100">
+                            <div class="text-center p-4">
+                                <div class="text-4xl mb-2">📷</div>
+                                <p class="text-xs text-slate-500">Sin imagen</p>
+                            </div>
+                        </div>
+                        `}
+                        <span class="absolute top-3 left-3 text-[10px] px-3 py-1.5 rounded-full bg-gradient-to-r from-[#0066ff] to-[#00d9ff] text-white font-bold shadow-lg border border-white/20 backdrop-blur-sm z-10">
+                            ${categoryLabels[p.category] || 'N/A'}
+                        </span>
+                        ${(() => {
+                            const discount = Number(p.discount || 0);
+                            return discount > 0;
+                        })() ? `
+                        <div class="absolute top-3 right-3 z-20 flex flex-col items-end gap-1">
+                            <span class="text-[11px] px-3 py-1.5 rounded-lg bg-gradient-to-r from-red-500 to-pink-500 text-white font-extrabold shadow-xl border-2 border-white/30 animate-pulse" style="box-shadow: 0 0 15px rgba(239,68,68,0.6);">
+                                -${Number(p.discount || 0)}%
+                            </span>
+                            <span class="text-[9px] px-2 py-0.5 rounded bg-gradient-to-r from-[#00ff88] to-[#00d9ff] text-white font-bold shadow-md">
+                                🔥 OFERTA
+                            </span>
+                        </div>
+                        ` : ''}
+                    </div>
+                    <div class="p-5 space-y-3">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg leading-tight group-hover:text-[#0066ff] transition-colors mb-1">${p.name}</h3>
+                            <p class="text-xs text-slate-600 line-clamp-2 min-h-[2.5rem]">${formattedDetails}</p>
+                        </div>
+                        <div class="flex items-center justify-between text-xs pt-2 border-t border-slate-100">
+                            <div class="flex items-center gap-2">
+                                <span class="text-slate-500 font-medium">Stock:</span>
+                                <span class="text-slate-900 font-bold text-sm">${p.stock}</span>
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-bold ${p.status === 'agotado' ? 'bg-red-100 text-red-700 border-2 border-red-300' : 'bg-gradient-to-r from-[#00ff88]/20 to-[#00d9ff]/20 text-[#00ff88] border-2 border-[#00ff88]/40'}">
+                                ${p.status === 'agotado' ? 'Agotado' : 'Disponible'}
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between pt-3 border-t-2 border-slate-100">
+                            <div>
+                                ${(() => {
+                                    const discount = Number(p.discount || 0);
+                                    return discount > 0;
+                                })() ? `
+                                    <div class="flex flex-col">
+                                        <span class="text-sm text-slate-500 line-through">${formatPrice(p.price, currency)}</span>
+                                        <span class="text-2xl font-bold bg-gradient-to-r from-[#0066ff] to-[#00d9ff] bg-clip-text text-transparent">${formatPrice(calculatePriceWithDiscount(p.price, Number(p.discount || 0)), currency)}</span>
+                                        <span class="text-xs font-bold text-red-600 mt-0.5">-${Number(p.discount || 0)}%</span>
+                                    </div>
+                                ` : `
+                                    <span class="text-2xl font-bold bg-gradient-to-r from-[#0066ff] to-[#00d9ff] bg-clip-text text-transparent">${formatPrice(p.price, currency)}</span>
+                                `}
+                            </div>
+                            <button class="bg-gradient-to-r from-[#0066ff] to-[#00d9ff] hover:from-[#0052cc] hover:to-[#00b8d9] text-white text-xs font-bold px-5 py-2.5 rounded-lg transition-all transform hover:scale-110 shadow-lg hover:shadow-xl" onclick="addToCart(${p.id}, event)" style="box-shadow: 0 0 20px rgba(0,217,255,0.4);">
+                                Añadir
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `;
+            }).join('');
+        };
+
+        const addToCart = (id, ev) => {
+            if (ev) ev.stopPropagation();
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            if (product.status === 'agotado' || product.stock <= 0) {
+                showToast('Producto sin stock disponible.', 'error');
+                return;
+            }
+            const existing = cart.find(i => i.id === id);
+            // Calcular el precio con descuento si existe
+            const discount = Number(product.discount || 0);
+            const finalPrice = discount > 0 
+                ? calculatePriceWithDiscount(product.price, discount) 
+                : product.price;
+            
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id, name: product.name, price: Number(finalPrice), currency: product.currency, qty: 1 });
+            }
+            renderCart();
+        };
+
+        const renderCart = () => {
+            const itemsEl = document.getElementById('cart-items');
+            const countEl = document.getElementById('cart-count');
+            const totalEl = document.getElementById('cart-total');
+            const totalItems = cart.reduce((acc, i) => acc + i.qty, 0);
+            const totalPrice = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
+            countEl.textContent = totalItems;
+            totalEl.textContent = formatPrice(totalPrice);
+
+            if (!cart.length) {
+                itemsEl.innerHTML = `
+                    <div class="flex flex-col items-center justify-center py-12">
+                        <div class="text-5xl mb-3">🛒</div>
+                        <p class="text-slate-500 text-sm font-medium">Tu carrito está vacío.</p>
+                        <p class="text-xs text-slate-400 mt-1">Agrega productos para comenzar</p>
+                    </div>
+                `;
+                return;
+            }
+
+            itemsEl.innerHTML = cart.map(i => `
+                <div class="flex items-center justify-between gap-3 border border-slate-200 rounded-xl px-4 py-3 bg-white hover:bg-slate-50 transition-colors shadow-sm">
+                    <div class="flex-1 min-w-0">
+                        <p class="font-semibold text-slate-900 text-sm truncate">${i.name}</p>
+                        <p class="text-xs text-slate-500 mt-0.5">${formatPrice(i.price, i.currency)} c/u</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button class="w-8 h-8 flex items-center justify-center bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 border border-slate-300 rounded-lg transition-all font-semibold text-sm" onclick="updateQty(${i.id}, -1)" title="Disminuir cantidad">−</button>
+                        <span class="w-8 text-center font-semibold text-slate-900 text-sm">${i.qty}</span>
+                        <button class="w-8 h-8 flex items-center justify-center bg-gradient-to-r from-[#0066ff] to-[#00d9ff] hover:from-[#0052cc] hover:to-[#00b8d9] text-white border border-[#00d9ff]/30 rounded-lg transition-all font-semibold text-sm shadow-md" onclick="updateQty(${i.id}, 1)" title="Aumentar cantidad" style="box-shadow: 0 0 10px rgba(0,217,255,0.2);">+</button>
+                    </div>
+                </div>
+            `).join('');
+        };
+
+        const updateQty = (id, delta) => {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== id);
+            }
+            renderCart();
+        };
+
+        const toggleCart = () => {
+            const modal = document.getElementById('cart-modal');
+            modal.classList.toggle('hidden');
+            modal.classList.toggle('flex');
+        };
+
+        // checkout está ahora en cart.js
+
+        const sendWhatsapp = (event) => {
+            if (event) event.preventDefault();
+            const name = document.getElementById('contact-name')?.value?.trim() || '';
+            const email = document.getElementById('contact-email')?.value?.trim() || '';
+            const message = document.getElementById('contact-message')?.value?.trim() || '';
+            const lines = [
+                'Hola, quiero hacer una consulta.',
+                name ? `Nombre: ${name}` : null,
+                email ? `Correo: ${email}` : null,
+                message ? `Mensaje: ${message}` : null
+            ].filter(Boolean);
+            const text = encodeURIComponent(lines.join('\n'));
+            const phone = '598099884367';
+            window.open(`https://wa.me/${phone}?text=${text}`, '_blank', 'noopener');
+        };
+
+        const fetchPublicProducts = async () => {
+            try {
+                const { response, data } = await fetchJson(API.publicProducts);
+                if (!response.ok || !data.success) {
+                    products = [];
+                    renderProducts(currentFilter);
+                    return;
+                }
+                products = Array.isArray(data.data) ? data.data : [];
+                // Normalizar los campos para asegurar tipos correctos
+                products = products.map(p => ({
+                    ...p,
+                    discount: p.discount !== null && p.discount !== undefined ? Number(p.discount) : 0,
+                    status: p.status || 'activo',
+                    stock: Number(p.stock || 0),
+                    price: Number(p.price || 0)
+                }));
+                renderProducts(currentFilter);
+            } catch (error) {
+                console.error('Error cargando productos:', error);
+                products = [];
+                renderProducts(currentFilter);
+            }
+        };
+
+        const openAdminPanel = async () => {
+            if (!currentUser || currentUser.role !== 'administrador') {
+                authMode = 'login';
+                openAuthModal('login');
+                updateAuthUI();
+                return;
+            }
+            document.getElementById('admin-panel-overlay').classList.add('active');
+            await loadAdminProducts();
+        };
+
+        const closeAdminPanel = () => {
+            document.getElementById('admin-panel-overlay').classList.remove('active');
+            safeHideProductModal();
+        };
+
+        const getFilteredAdminProducts = () => {
+            const search = (document.getElementById('search-input').value || '').trim().toLowerCase();
+            const category = document.getElementById('filter-category').value || 'all';
+            const status = document.getElementById('filter-status').value || 'all';
+            return adminProducts.filter(product => {
+                const matchesSearch = !search || product.name.toLowerCase().includes(search) || String(product.id).includes(search);
+                const matchesCategory = category === 'all' || product.category === category;
+                const matchesStatus = status === 'all' || product.status === status;
+                return matchesSearch && matchesCategory && matchesStatus;
+            });
+        };
+
+        const updateAdminStats = () => {
+            document.getElementById('stat-total').textContent = adminProducts.length;
+            document.getElementById('stat-active').textContent = adminProducts.filter(p => p.status === 'activo').length;
+            document.getElementById('stat-paused').textContent = adminProducts.filter(p => p.status === 'pausado').length;
+            document.getElementById('stat-out').textContent = adminProducts.filter(p => p.status === 'agotado').length;
+        };
+
+        const renderAdminRows = () => {
+            const tbody = document.getElementById('products-table-body');
+            const rows = getFilteredAdminProducts();
+            tbody.innerHTML = '';
+            if (!rows.length) {
+                const row = document.createElement('tr');
+                const cell = document.createElement('td');
+                cell.colSpan = 8;
+                cell.className = 'text-center';
+                cell.style.cssText = 'padding: 60px 20px; color: #64748b;';
+                cell.innerHTML = `
+                    <div style="font-size: 3rem; margin-bottom: 16px;">🔍</div>
+                    <p style="font-size: 1.1rem; font-weight: 600; color: #334155; margin-bottom: 8px;">No hay resultados</p>
+                    <p style="font-size: 0.9rem; color: #64748b;">No se encontraron productos con los filtros seleccionados.</p>
+                `;
+                row.appendChild(cell);
+                tbody.appendChild(row);
+                return;
+            }
+
+            const statusBadges = {
+                activo: { text: 'Activo', className: 'badge', style: 'background: linear-gradient(135deg, #00ff88, #00d9ff); color: white; padding: 6px 12px; border-radius: 20px; font-weight: 600; font-size: 0.75rem; border: none;' },
+                pausado: { text: 'Pausado', className: 'badge', style: 'background: linear-gradient(135deg, #f59e0b, #fbbf24); color: white; padding: 6px 12px; border-radius: 20px; font-weight: 600; font-size: 0.75rem; border: none;' },
+                agotado: { text: 'Agotado', className: 'badge', style: 'background: linear-gradient(135deg, #ef4444, #f87171); color: white; padding: 6px 12px; border-radius: 20px; font-weight: 600; font-size: 0.75rem; border: none;' }
+            };
+
+            rows.forEach((product, index) => {
+                const row = document.createElement('tr');
+                row.style.cssText = 'transition: all 0.2s; border-bottom: 1px solid #f1f5f9;';
+                row.onmouseenter = function() { this.style.backgroundColor = '#f8fafc'; };
+                row.onmouseleave = function() { this.style.backgroundColor = index % 2 === 0 ? '#ffffff' : '#fafbfc'; };
+                if (index % 2 === 0) {
+                    row.style.backgroundColor = '#ffffff';
+                } else {
+                    row.style.backgroundColor = '#fafbfc';
+                }
+
+                const idCell = document.createElement('td');
+                idCell.textContent = product.id;
+                idCell.style.cssText = 'font-weight: 600; color: #334155; padding: 16px;';
+                row.appendChild(idCell);
+
+                const imageCell = document.createElement('td');
+                const image = document.createElement('img');
+                image.src = product.img;
+                image.alt = product.name;
+                image.loading = 'lazy';
+                image.width = 60;
+                image.height = 60;
+                image.style.cssText = 'width: 60px; height: 60px; object-fit: contain; border-radius: 8px; background-color: white; border: 2px solid #e2e8f0; padding: 4px; transition: transform 0.2s;';
+                image.onmouseenter = function() { this.style.transform = 'scale(1.1)'; this.style.borderColor = '#00d9ff'; };
+                image.onmouseleave = function() { this.style.transform = 'scale(1)'; this.style.borderColor = '#e2e8f0'; };
+                imageCell.style.cssText = 'padding: 16px;';
+                imageCell.appendChild(image);
+                row.appendChild(imageCell);
+
+                const nameCell = document.createElement('td');
+                nameCell.textContent = product.name;
+                nameCell.style.cssText = 'font-weight: 600; color: #0f172a; padding: 16px;';
+                row.appendChild(nameCell);
+
+                const categoryCell = document.createElement('td');
+                categoryCell.textContent = categoryLabels[product.category] || 'N/A';
+                categoryCell.style.cssText = 'color: #64748b; padding: 16px;';
+                row.appendChild(categoryCell);
+
+                const priceCell = document.createElement('td');
+                priceCell.textContent = formatPrice(product.price, product.currency);
+                priceCell.style.cssText = 'font-weight: 700; color: #0066ff; padding: 16px;';
+                row.appendChild(priceCell);
+
+                const stockCell = document.createElement('td');
+                stockCell.textContent = product.stock;
+                stockCell.style.cssText = 'font-weight: 600; color: #334155; padding: 16px;';
+                row.appendChild(stockCell);
+
+                const statusCell = document.createElement('td');
+                const badge = document.createElement('span');
+                const badgeData = statusBadges[product.status];
+                if (badgeData) {
+                    badge.className = badgeData.className;
+                    badge.textContent = badgeData.text;
+                    badge.style.cssText = badgeData.style;
+                }
+                statusCell.style.cssText = 'padding: 16px;';
+                statusCell.appendChild(badge);
+                row.appendChild(statusCell);
+
+                const actionsCell = document.createElement('td');
+                actionsCell.style.cssText = 'padding: 16px;';
+                
+                const editBtn = document.createElement('button');
+                editBtn.className = 'btn btn-sm btn-edit me-2';
+                editBtn.dataset.id = product.id;
+                editBtn.setAttribute('aria-label', 'Editar producto');
+                editBtn.innerHTML = '<i class="fas fa-edit" aria-hidden="true"></i>';
+                editBtn.style.cssText = 'background: linear-gradient(135deg, #0066ff, #00d9ff); color: white; border: none; border-radius: 8px; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; transition: all 0.3s; box-shadow: 0 2px 8px rgba(0,217,255,0.3);';
+                editBtn.onmouseenter = function() { this.style.transform = 'scale(1.1)'; this.style.boxShadow = '0 4px 12px rgba(0,217,255,0.5)'; };
+                editBtn.onmouseleave = function() { this.style.transform = 'scale(1)'; this.style.boxShadow = '0 2px 8px rgba(0,217,255,0.3)'; };
+
+                const deleteBtn = document.createElement('button');
+                deleteBtn.className = 'btn btn-sm btn-delete';
+                deleteBtn.dataset.id = product.id;
+                deleteBtn.setAttribute('aria-label', 'Eliminar producto');
+                deleteBtn.innerHTML = '<i class="fas fa-trash" aria-hidden="true"></i>';
+                deleteBtn.style.cssText = 'background: linear-gradient(135deg, #ef4444, #f87171); color: white; border: none; border-radius: 8px; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; transition: all 0.3s; box-shadow: 0 2px 8px rgba(239,68,68,0.3);';
+                deleteBtn.onmouseenter = function() { this.style.transform = 'scale(1.1)'; this.style.boxShadow = '0 4px 12px rgba(239,68,68,0.5)'; };
+                deleteBtn.onmouseleave = function() { this.style.transform = 'scale(1)'; this.style.boxShadow = '0 2px 8px rgba(239,68,68,0.3)'; };
+
+                actionsCell.appendChild(editBtn);
+                actionsCell.appendChild(deleteBtn);
+                row.appendChild(actionsCell);
+
+                tbody.appendChild(row);
+            });
+        };
+
+        const loadAdminProducts = async () => {
+            const warning = document.getElementById('auth-warning');
+            warning.classList.add('d-none');
+            const tbody = document.getElementById('products-table-body');
+            tbody.innerHTML = '<tr><td colspan="8" class="text-center">Cargando...</td></tr>';
+            try {
+                const { response, data } = await fetchJson(API.adminProducts);
+                if (response.status === 401) {
+                    warning.classList.remove('d-none');
+                    adminSession = { loggedIn: false, csrfToken: '' };
+                    setCurrentUser(null);
+                    return;
+                }
+                if (!response.ok || !data.success) {
+                    tbody.innerHTML = '<tr><td colspan="8" class="text-center">Error al cargar productos.</td></tr>';
+                    return;
+                }
+                adminProducts = Array.isArray(data.data) ? data.data : [];
+                updateAdminStats();
+                renderAdminRows();
+            } catch (error) {
+                const message = error?.name === 'AbortError'
+                    ? 'La solicitud tardó demasiado.'
+                    : 'Error al cargar productos.';
+                tbody.innerHTML = `<tr><td colspan="8" class="text-center">${message}</td></tr>`;
+            }
+        };
+
+        const openProductModal = (productId = null) => {
+            try {
+                const form = document.getElementById('product-form');
+                form.reset();
+                const label = document.getElementById('productModalLabel');
+                if (productId) {
+                    const product = adminProducts.find(p => p.id == productId);
+                    if (!product) return;
+                    label.textContent = 'Editar Producto';
+                    document.getElementById('product-id').value = product.id;
+                    document.getElementById('product-name').value = product.name;
+                    document.getElementById('product-category').value = product.category;
+                    document.getElementById('product-status').value = product.status;
+                    document.getElementById('product-price').value = product.price;
+                    document.getElementById('product-currency').value = product.currency;
+                    document.getElementById('product-discount').value = product.discount || 0;
+                    document.getElementById('product-stock').value = product.stock;
+                    document.getElementById('product-img').value = product.img;
+                    document.getElementById('product-details').value = product.details || '';
+                    updateImagePreview(product.img);
+                } else {
+                    label.textContent = 'Añadir Nuevo Producto';
+                    document.getElementById('product-id').value = '';
+                    document.getElementById('product-discount').value = 0;
+                    updateImagePreview('');
+                }
+                const modal = getBootstrapModal();
+                if (!modal) return;
+                forceCloseBootstrapBackdrops();
+                modal.show();
+            } catch (error) {
+                showRuntimeError(`Error abriendo el modal: ${error?.message || error}`);
+            }
+        };
+
+        const updateImagePreview = (url) => {
+            const imagePreview = document.getElementById('product-img-preview');
+            const imagePreviewEmpty = document.getElementById('image-preview-empty');
+            if (!imagePreview || !imagePreviewEmpty) return;
+            const trimmedUrl = url ? url.trim() : '';
+            if (trimmedUrl.length > 5 && (trimmedUrl.startsWith('http://') || trimmedUrl.startsWith('https://'))) {
+                // Limpiar event listeners anteriores
+                imagePreview.onerror = null;
+                imagePreview.onload = null;
+                
+                imagePreview.src = trimmedUrl;
+                imagePreview.style.display = 'block';
+                imagePreviewEmpty.style.display = 'none';
+                
+                imagePreview.onerror = function() {
+                    this.style.display = 'none';
+                    imagePreviewEmpty.style.display = 'block';
+                    imagePreviewEmpty.textContent = 'Error al cargar la imagen. Verifica que la URL sea válida y accesible.';
+                };
+                imagePreview.onload = function() {
+                    imagePreviewEmpty.textContent = 'Agregá una URL para ver la imagen.';
+                };
+            } else {
+                imagePreview.src = '';
+                imagePreview.style.display = 'none';
+                imagePreviewEmpty.style.display = 'block';
+                imagePreviewEmpty.textContent = 'Agregá una URL para ver la imagen.';
+            }
+        };
+
+        const saveAdminProduct = async (payload) => {
+            try {
+                const { response, data } = await fetchJson(API.manage, {
+                    method: 'POST',
+                    headers: { 'X-CSRF-Token': adminSession.csrfToken },
+                    body: JSON.stringify(payload)
+                });
+                
+                // Verificar primero si hay un error en el contenido JSON
+                if (data.status === 'error') {
+                    const errorMsg = data.message || 'Error desconocido del servidor';
+                    throw new Error(errorMsg);
+                }
+                
+                // Verificar también el código HTTP
+                if (!response.ok) {
+                    const errorMsg = data.message || `Error HTTP ${response.status}`;
+                    throw new Error(errorMsg);
+                }
+                
+                // Verificar que el status sea success
+                if (data.status !== 'success') {
+                    const errorMsg = data.message || 'Respuesta inválida del servidor';
+                    throw new Error(errorMsg);
+                }
+            } catch (error) {
+                // Si es un error de red o fetch, mantener el mensaje original
+                if (error.name === 'TypeError' && error.message.includes('fetch')) {
+                    throw new Error('Error de conexión. Verifica tu conexión a internet.');
+                }
+                // Si ya tiene un mensaje, re-lanzarlo
+                if (error.message) {
+                    throw error;
+                }
+                // Mensaje genérico si no hay más información
+                throw new Error('Error desconocido al guardar el producto.');
+            }
+        };
+
+        const deleteAdminProduct = async (id) => {
+            const { response, data } = await fetchJson(API.delete, {
+                method: 'POST',
+                headers: { 'X-CSRF-Token': adminSession.csrfToken },
+                body: JSON.stringify({ id })
+            });
+            if (!response.ok || data.status !== 'success') {
+                throw new Error(data.message || 'No se pudo eliminar');
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            await checkSession();
+            updateUserUI();
+            await fetchPublicProducts();
+
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.dataset.filter;
+                    currentFilter = filter;
+                    document.querySelectorAll('.filter-btn').forEach(b => {
+                        // Remover estilos activos
+                        b.classList.remove('bg-gradient-to-r', 'from-[#0066ff]', 'to-[#00d9ff]', 'text-white', 'border', 'border-[#00d9ff]/30');
+                        b.classList.remove('bg-white', 'border-2', 'border-slate-200', 'text-slate-700');
+                        // Aplicar estilos inactivos
+                        b.classList.add('bg-white', 'border-2', 'border-slate-200', 'text-slate-700');
+                        b.style.boxShadow = '';
+                    });
+                    // Aplicar estilos activos al botón seleccionado
+                    btn.classList.remove('bg-white', 'border-2', 'border-slate-200', 'text-slate-700');
+                    btn.classList.add('bg-gradient-to-r', 'from-[#0066ff]', 'to-[#00d9ff]', 'text-white');
+                    btn.style.boxShadow = '0 0 15px rgba(0,217,255,0.3)';
+                    renderProducts(filter);
+                });
+            });
+
+            document.getElementById('auth-modal').addEventListener('click', (e) => {
+                if (e.target.id === 'auth-modal') closeAuthModal();
+            });
+            document.getElementById('cart-modal').addEventListener('click', (e) => {
+                if (e.target.id === 'cart-modal') toggleCart();
+            });
+            document.getElementById('admin-panel-close').addEventListener('click', closeAdminPanel);
+            document.getElementById('admin-panel-overlay').addEventListener('click', (e) => {
+                if (e.target.id === 'admin-panel-overlay') closeAdminPanel();
+            });
+            document.addEventListener('click', (e) => {
+                if (e.target.classList?.contains('modal-backdrop')) {
+                    forceCloseBootstrapBackdrops();
+                }
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key !== 'Escape') return;
+                if (productModalInstance) productModalInstance.hide();
+                forceCloseBootstrapBackdrops();
+                closeAdminPanel();
+                closeAuthModal();
+                const cart = document.getElementById('cart-modal');
+                if (cart?.classList.contains('flex')) toggleCart();
+            });
+            document.getElementById('admin-btn').addEventListener('click', openAdminPanel);
+
+            document.getElementById('add-product-btn').addEventListener('click', () => openProductModal());
+            const productModalEl = document.getElementById('productModal');
+            if (productModalEl) {
+                productModalEl.addEventListener('hide.bs.modal', () => {
+                    forceCloseBootstrapBackdrops();
+                });
+                productModalEl.addEventListener('hidden.bs.modal', () => {
+                    setTimeout(() => {
+                        forceCloseBootstrapBackdrops();
+                    }, 50);
+                });
+                productModalEl.addEventListener('click', (event) => {
+                    if (event.target === productModalEl) {
+                        const modal = getBootstrapModal();
+                        if (modal) modal.hide();
+                    }
+                });
+            }
+            document.getElementById('products-table-body').addEventListener('click', async (e) => {
+                const editBtn = e.target.closest('.btn-edit');
+                if (editBtn) {
+                    openProductModal(editBtn.dataset.id);
+                }
+                const deleteBtn = e.target.closest('.btn-delete');
+                if (deleteBtn) {
+                    const id = deleteBtn.dataset.id;
+                    const confirmed = await showModal(
+                        'Confirmar eliminación',
+                        '¿Estás seguro de que quieres eliminar este producto? Esta acción no se puede deshacer.',
+                        'warning',
+                        { confirmText: 'Eliminar', cancelText: 'Cancelar' }
+                    );
+                    if (confirmed) {
+                        try {
+                            await deleteAdminProduct(id);
+                            await loadAdminProducts();
+                            await fetchPublicProducts();
+                            showToast('Producto eliminado exitosamente', 'success');
+                        } catch (err) {
+                            showToast('Error: ' + err.message, 'error');
+                        }
+                    }
+                }
+            });
+
+            document.getElementById('product-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const modal = getBootstrapModal();
+                if (!modal) return;
+                const form = e.currentTarget;
+                
+                // Validación personalizada para la URL de imagen
+                const imgUrl = document.getElementById('product-img').value.trim();
+                if (!imgUrl || (!imgUrl.startsWith('http://') && !imgUrl.startsWith('https://'))) {
+                    setFormStatus('La URL de la imagen debe comenzar con http:// o https://', 'danger');
+                    document.getElementById('product-img').focus();
+                    return;
+                }
+                
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
+                }
+                const submitBtn = form.querySelector('button[type="submit"]');
+                if (submitBtn?.disabled) return;
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.dataset.originalText = submitBtn.textContent || '';
+                    submitBtn.textContent = 'Guardando...';
+                }
+                setFormStatus('Guardando producto...', 'muted');
+                const discountValue = parseFloat(document.getElementById('product-discount').value) || 0;
+                const discount = Math.max(0, Math.min(100, discountValue)); // Asegurar que esté entre 0 y 100
+                
+                const payload = {
+                    id: document.getElementById('product-id').value || null,
+                    name: document.getElementById('product-name').value,
+                    category: document.getElementById('product-category').value,
+                    status: document.getElementById('product-status').value,
+                    price: parseFloat(document.getElementById('product-price').value),
+                    currency: document.getElementById('product-currency').value,
+                    discount: discount,
+                    stock: parseInt(document.getElementById('product-stock').value, 10),
+                    img: imgUrl,
+                    details: document.getElementById('product-details').value
+                };
+                try {
+                    await saveAdminProduct(payload);
+                    safeHideProductModal();
+                    await loadAdminProducts();
+                    await fetchPublicProducts();
+                    setFormStatus('Producto guardado exitosamente.', 'success');
+                } catch (err) {
+                    console.error('Error guardando producto:', err);
+                    let message = 'Error al guardar el producto.';
+                    
+                    if (err?.name === 'AbortError') {
+                        message = 'La solicitud tardó demasiado. Intenta nuevamente.';
+                    } else if (err?.message) {
+                        message = err.message;
+                    }
+                    
+                    showToast(message, 'error');
+                    setFormStatus(message, 'danger');
+                } finally {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = submitBtn.dataset.originalText || 'Guardar';
+                        delete submitBtn.dataset.originalText;
+                    }
+                    forceCloseBootstrapBackdrops();
+                }
+            });
+
+            document.getElementById('product-img').addEventListener('input', (e) => updateImagePreview(e.target.value));
+            document.getElementById('preview-image-btn').addEventListener('click', () => updateImagePreview(document.getElementById('product-img').value));
+
+            document.querySelectorAll('.detail-chip').forEach(chip => {
+                chip.addEventListener('click', () => {
+                    const value = chip.dataset.detail;
+                    const textarea = document.getElementById('product-details');
+                    if (!textarea || !value) return;
+                    const current = textarea.value.trim();
+                    const item = `<li>${value}</li>`;
+                    if (current.includes(item)) return;
+                    textarea.value = current ? `${current}${item}` : item;
+                });
+            });
+
+            ['search-input', 'filter-category', 'filter-status'].forEach(id => {
+                const element = document.getElementById(id);
+                element.addEventListener('input', renderAdminRows);
+                element.addEventListener('change', renderAdminRows);
+            });
+
+            window.addEventListener('error', (event) => {
+                showRuntimeError(`Error inesperado: ${event.message}`);
+            });
+            window.addEventListener('unhandledrejection', (event) => {
+                const reason = event.reason?.message || String(event.reason || 'Error desconocido');
+                showRuntimeError(`Error inesperado: ${reason}`);
+            });
+        });
+
+        window.openAuthModal = openAuthModal;
+        window.closeAuthModal = closeAuthModal;
+        window.toggleAuthMode = toggleAuthMode;
+        window.handleAuthSubmit = handleAuthSubmit;
+        window.toggleCart = toggleCart;
+        window.checkout = checkout;
+        window.logout = logout;
+        window.addToCart = addToCart;
+        window.updateQty = updateQty;
+        window.sendWhatsapp = sendWhatsapp;
+    </script>
+</body>
+</html>
